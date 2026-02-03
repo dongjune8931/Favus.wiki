@@ -1,7 +1,3 @@
-# FAVUS — S3 Multipart Upload CLI & Real-time Monitoring
-
----
-
 ## Troubleshooting / Engineering Notes
 
 - [[Worker Pool 기반 병렬 Multipart Upload]]
