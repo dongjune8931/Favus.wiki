@@ -1,5 +1,4 @@
-# Worker Pool 기반 병렬 Multipart Upload
-## Executive Summary
+# Executive Summary
 ### 문제
 
 Multipart Upload를 순차적으로 처리할 경우,
